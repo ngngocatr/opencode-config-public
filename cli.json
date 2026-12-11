@@ -1,0 +1,11 @@
+{
+  "$schema": "https://opencode.ai/v2/cli.json",
+  "theme": {
+    "name": "system"
+  },
+  "plugins": [
+    "opencode-subagent-control",
+    "opencode-skills-tui",
+    "file://{env:HOME}/.config/opencode-v1/opencode/plugins/quota"
+  ]
+}
